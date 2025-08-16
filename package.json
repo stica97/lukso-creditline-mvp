@@ -1,0 +1,27 @@
+{
+  "name": "lukso-creditline-mvp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "hardhat compile",
+    "deploy:l16": "hardhat run --network l16 scripts/deploy.ts",
+    "fund:l16": "hardhat run --network l16 scripts/fund.ts",
+    "spend:l16": "hardhat run --network l16 scripts/spend.ts",
+    "repay:l16": "hardhat run --network l16 scripts/repay.ts",
+    "deployv2:l16": "hardhat run --network l16 scripts/deploy_v2.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "chai": "^4.5.0",
+    "dotenv": "^17.2.1",
+    "hardhat": "^2.26.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
